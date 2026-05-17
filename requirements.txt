@@ -1,0 +1,4 @@
+tensorflow==2.18.0
+tensorflowjs==4.22.0
+matplotlib
+scikit-learn
